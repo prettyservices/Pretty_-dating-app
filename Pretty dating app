@@ -1,0 +1,60 @@
+pretty_dating_app/
+│
+├── lib/
+│   ├── main.dart
+│   ├── screens/
+│   │   ├── login_screen.dart
+│   │   ├── signup_screen.dart
+│   │   ├── home_screen.dart
+│   │   ├── chat_screen.dart
+│   │   ├── profile_screen.dart
+│   │   └── payment_screen.dart
+│   │
+│   ├── services/
+│   │   ├── mpesa_service.dart
+│   │   ├── auth_service.dart
+│   │   ├── referral_service.dart
+│   │   └── theme_service.dart
+│   │
+│   ├── models/
+│   │   ├── user_model.dart
+│   │   └── message_model.dart
+│   │
+│   └── widgets/
+│       ├── custom_button.dart
+│       ├── custom_input.dart
+│       └── chat_bubble.dart
+│
+├── android/
+│   ├── app/
+│   │   ├── build.gradle
+│   │   ├── google-services.json  ← (replace this with your real Firebase JSON later)
+│   │   └── src/
+│   │       └── main/
+│   │           ├── AndroidManifest.xml
+│   │           └── kotlin/
+│   │               └── com/example/prettydating/MainActivity.kt
+│   ├── build.gradle
+│   └── gradle.properties
+│
+├── assets/
+│   ├── icons/
+│   │   ├── app_icon.png
+│   │   ├── logo.png
+│   │   └── heart.png
+│   └── images/
+│       ├── splash.png
+│       ├── user_placeholder.png
+│       └── match_background.png
+│
+├── admin-hosting/
+│   ├── index.html
+│   ├── style.css
+│   ├── admin.js
+│   └── privacy.html
+│
+├── pubspec.yaml
+├── firebase.json
+├── README.md
+├── placeholder_app_release.txt
+└── .gitignore
